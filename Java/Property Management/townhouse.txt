@@ -1,0 +1,3 @@
+Townhouses
+Name            Cell num        Months     Type     Beds     Baths        Rent(pm)  
+Joe Bloom    0879678223   24           T            4            3            R19000,00    
